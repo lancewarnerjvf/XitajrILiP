@@ -1,0 +1,13 @@
+import random
+
+def generate_random_numbers():
+    random_numbers = [random.randint(1, 100) for _ in range(10)]
+    return random_numbers
+
+def calculate_sum_of_numbers(numbers):
+    return sum(numbers)
+
+random_numbers = generate_random_numbers()
+sum_of_numbers = calculate_sum_of_numbers(random_numbers)
+print("Generated random numbers:", random_numbers)
+print("Sum of random numbers:", sum_of_numbers)
